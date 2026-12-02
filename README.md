@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Coderaft
 
-## Getting Started
+A Next.js site that presents Coderaft’s work, capabilities, systems, sectors, delivery method, and engagement options. The home page ends with company and contact sections.
 
-First, run the development server:
+## Run locally
 
-```bash
+From the repository root, with Node.js and npm installed:
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [localhost:3000](http://localhost:3000/).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Command | Purpose |
+| --- | --- |
+| `npm run lint` | Run ESLint. |
+| `npm run build` | Produce the production build. |
+| `npm start` | Serve the production build after building. |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Where to make changes
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [`app/page.tsx`](app/page.tsx) sets the home-page section order.
+- [`components/site/`](components/site/) contains the navigation, hero, work, capabilities, and contact sections.
+- [`components/ui/`](components/ui/) contains the backdrop, scroll progress indicator, and other UI building blocks.
+- [`content/`](content/) holds site content; [`public/`](public/) holds static assets.
+- [`package.json`](package.json) defines the scripts and dependencies: Next.js, React, Tailwind CSS, Framer Motion, and Lucide.
